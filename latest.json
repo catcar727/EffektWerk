@@ -1,11 +1,11 @@
 {
   "app": "EffektWerk",
   "package": "de.hitzler.effektwerk",
-  "version": "5.8",
-  "versionCode": 49,
-  "url": "https://raw.githubusercontent.com/catcar727/EffektWerk/main/apk/effektwerk-5.8-release.apk",
-  "size": 983837,
-  "sha256": "4985be7fa434c7b026e5e723081af534dcc89531f409bf320f48a7441fbe10d4",
-  "date": "2026-11-26",
-  "notes": "5 neue Waben-Effekte\n- Wabenläufer, Netzwelle, Kantenblitz, Wabenfarben, Neuronen\n- Kanten, Knoten und Waben werden automatisch aus dem Scan erkannt"
+  "version": "5.9",
+  "versionCode": 50,
+  "url": "https://raw.githubusercontent.com/catcar727/EffektWerk/main/apk/effektwerk-5.9-release.apk",
+  "size": 992029,
+  "sha256": "0b190547ca6285db4e32c895b53253d59a3d09662646c1c10f15be07aa7e22da",
+  "date": "2026-11-28",
+  "notes": "Segmente einzeln scannen\n- Scan-Bereich wählen (WLED-Segment, Strang, eigener Bereich) mit Test-Leuchten\n- Teile werden zu einer Struktur zusammengesetzt und lassen sich ausrichten\n- Aktive Presets/Playlists stören das Live-Bild nicht mehr\n- Hinweise zu dunklen LEDs und „Use main segment only“"
 }
