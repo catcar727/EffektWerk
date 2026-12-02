@@ -1,11 +1,11 @@
 {
   "app": "EffektWerk",
   "package": "de.hitzler.effektwerk",
-  "version": "5.9",
-  "versionCode": 50,
-  "url": "https://raw.githubusercontent.com/catcar727/EffektWerk/main/apk/effektwerk-5.9-release.apk",
-  "size": 992029,
-  "sha256": "0b190547ca6285db4e32c895b53253d59a3d09662646c1c10f15be07aa7e22da",
-  "date": "2026-11-28",
-  "notes": "Segmente einzeln scannen\n- Scan-Bereich wählen (WLED-Segment, Strang, eigener Bereich) mit Test-Leuchten\n- Teile werden zu einer Struktur zusammengesetzt und lassen sich ausrichten\n- Aktive Presets/Playlists stören das Live-Bild nicht mehr\n- Hinweise zu dunklen LEDs und „Use main segment only“"
+  "version": "6.0",
+  "versionCode": 51,
+  "url": "https://raw.githubusercontent.com/catcar727/EffektWerk/main/apk/effektwerk-6.0-release.apk",
+  "size": 996125,
+  "sha256": "9603a61033b27f1319c181bd556fb8761c925822a64e0db8b0384b34dded32c3",
+  "date": "2026-12-02",
+  "notes": "Musik funktioniert wieder\n- Mikrofon repariert, mit automatischer Verstärkung\n- Neu: „Handy-Musik“ – LEDs reagieren direkt auf den Ton deiner Musik-App"
 }
