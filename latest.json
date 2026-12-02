@@ -1,11 +1,11 @@
 {
   "app": "EffektWerk",
   "package": "de.hitzler.effektwerk",
-  "version": "6.1",
-  "versionCode": 52,
-  "url": "https://raw.githubusercontent.com/catcar727/EffektWerk/main/apk/effektwerk-6.1-release.apk",
+  "version": "6.2",
+  "versionCode": 53,
+  "url": "https://raw.githubusercontent.com/catcar727/EffektWerk/main/apk/effektwerk-6.2-release.apk",
   "size": 996125,
-  "sha256": "c80e9dba6ae4ba6844ed11c3077ed1e6e70e2c8fabefba89bcf93d0642609d9a",
+  "sha256": "a58b721f790ce0ecef73eaf8ae95508a7c94bea52f528968809eadfa99ca5604",
   "date": "2026-12-02",
-  "notes": "Musik-Effekte reagieren deutlich besser\n- Jedes Frequenzband regelt sich selbst nach, laut wie leise\n- Bass übersteuert nicht mehr\n- Beat-Erkennung trifft jeden Schlag"
+  "notes": "Updates kommen sofort an\n- Update-Suche fragt GitHub direkt ab\n- Enthält die verbesserten Musik-Effekte aus 6.1"
 }
