@@ -1,11 +1,11 @@
 {
   "app": "EffektWerk",
   "package": "de.hitzler.effektwerk",
-  "version": "6.0",
-  "versionCode": 51,
-  "url": "https://raw.githubusercontent.com/catcar727/EffektWerk/main/apk/effektwerk-6.0-release.apk",
+  "version": "6.1",
+  "versionCode": 52,
+  "url": "https://raw.githubusercontent.com/catcar727/EffektWerk/main/apk/effektwerk-6.1-release.apk",
   "size": 996125,
-  "sha256": "9603a61033b27f1319c181bd556fb8761c925822a64e0db8b0384b34dded32c3",
+  "sha256": "c80e9dba6ae4ba6844ed11c3077ed1e6e70e2c8fabefba89bcf93d0642609d9a",
   "date": "2026-12-02",
-  "notes": "Musik funktioniert wieder\n- Mikrofon repariert, mit automatischer Verstärkung\n- Neu: „Handy-Musik“ – LEDs reagieren direkt auf den Ton deiner Musik-App"
+  "notes": "Musik-Effekte reagieren deutlich besser\n- Jedes Frequenzband regelt sich selbst nach, laut wie leise\n- Bass übersteuert nicht mehr\n- Beat-Erkennung trifft jeden Schlag"
 }
