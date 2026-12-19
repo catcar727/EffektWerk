@@ -1,11 +1,11 @@
 {
   "app": "EffektWerk",
   "package": "de.hitzler.effektwerk",
-  "version": "6.7",
-  "versionCode": 58,
-  "url": "https://raw.githubusercontent.com/catcar727/EffektWerk/main/apk/effektwerk-6.7-release.apk",
+  "version": "6.8",
+  "versionCode": 59,
+  "url": "https://raw.githubusercontent.com/catcar727/EffektWerk/main/apk/effektwerk-6.8-release.apk",
   "size": 1008413,
-  "sha256": "c8a0e105a8c46d395202a881940952c6f922a253d0bd95e85a20e3e844087812",
-  "date": "2026-12-19",
-  "notes": "Neue untere Leiste\n- Geräte · Effekte · Form · Einstellungen · Feedback\n- Favoriten und Auto-Wechsel im Effekte-Reiter unter „★ Favoriten“\n- Feedback mit eigenem Reiter"
+  "sha256": "c6df0bd476d195cc4430452970b47ee576c1928d50aaaa8d4ce7397c6881b638",
+  "date": "2026-12-20",
+  "notes": "Matrix anlegen\n- Form → Matrix: beliebige Größe, Serpentine oder gleiche Richtung, Zeilen oder Spalten, Startecke\n- Start-LED für Teil-Matrizen, Lauflicht-Test am Gerät\n- Matrizen speichern und als exaktes Raster an WLED senden"
 }
