@@ -1,11 +1,11 @@
 {
   "app": "EffektWerk",
   "package": "de.hitzler.effektwerk",
-  "version": "6.5",
-  "versionCode": 56,
-  "url": "https://raw.githubusercontent.com/catcar727/EffektWerk/main/apk/effektwerk-6.5-release.apk",
+  "version": "6.6",
+  "versionCode": 57,
+  "url": "https://raw.githubusercontent.com/catcar727/EffektWerk/main/apk/effektwerk-6.6-release.apk",
   "size": 1008413,
-  "sha256": "92a4ddfc2b5763fce8cd98e23109f5651fa3535055930393c090545c465fc375",
+  "sha256": "81fbdc2ad265503c9f59812ba1d79cc46e3d781a1c93477278b30ea75061c9e7",
   "date": "2026-12-19",
-  "notes": "Streifen einzeichnen\n- Form → Zeichnen: Streifen über ein Foto nachfahren, LEDs werden gleichmäßig verteilt\n- Foto aufnehmen oder aus der Galerie, Punkte verschieben, Kurven glätten, Testen\n- Gezeichnete Streifen werden Teil der Form und lassen sich mit Scans kombinieren"
+  "notes": "Neue Akzentfarbe Violett\n- Passend zum Buddy: Knöpfe, Auswahl, Regler, Reiter und Effekt-Rahmen"
 }
