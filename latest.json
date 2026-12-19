@@ -1,11 +1,11 @@
 {
   "app": "EffektWerk",
   "package": "de.hitzler.effektwerk",
-  "version": "6.4",
-  "versionCode": 55,
-  "url": "https://raw.githubusercontent.com/catcar727/EffektWerk/main/apk/effektwerk-6.4-release.apk",
-  "size": 1004317,
-  "sha256": "d9118f6aa9fa65b2e3253fe305520de85689866d73d9b86c895bfcf7e8e06dbb",
+  "version": "6.5",
+  "versionCode": 56,
+  "url": "https://raw.githubusercontent.com/catcar727/EffektWerk/main/apk/effektwerk-6.5-release.apk",
+  "size": 1008413,
+  "sha256": "92a4ddfc2b5763fce8cd98e23109f5651fa3535055930393c090545c465fc375",
   "date": "2026-12-19",
-  "notes": "Form an WLED übertragen\n- Neuer Reiter „Form“: Scannen · Teile · An WLED · Teilen\n- LED-Karte aus deinem Scan an WLED senden: WLEDs eigene 2D-Effekte laufen passend auf deiner Form, auch ohne Handy\n- Auto-Raster, Vorschau, Speicher-Prüfung und Rückgängig"
+  "notes": "Streifen einzeichnen\n- Form → Zeichnen: Streifen über ein Foto nachfahren, LEDs werden gleichmäßig verteilt\n- Foto aufnehmen oder aus der Galerie, Punkte verschieben, Kurven glätten, Testen\n- Gezeichnete Streifen werden Teil der Form und lassen sich mit Scans kombinieren"
 }
