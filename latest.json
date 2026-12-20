@@ -1,11 +1,11 @@
 {
   "app": "EffektWerk",
   "package": "de.hitzler.effektwerk",
-  "version": "6.9",
-  "versionCode": 60,
-  "url": "https://raw.githubusercontent.com/catcar727/EffektWerk/main/apk/effektwerk-6.9-release.apk",
+  "version": "7.0",
+  "versionCode": 61,
+  "url": "https://raw.githubusercontent.com/catcar727/EffektWerk/main/apk/effektwerk-7.0-release.apk",
   "size": 1016605,
-  "sha256": "1da5eb4c61990c8848e4fa9810916e1d830dbf99541b34496f243142e3b8d892",
+  "sha256": "59b43309470ed251b2861382653ef9681fcfff574045f86892e4750957011852",
   "date": "2026-12-20",
-  "notes": "Lauftext, Bilder und Matrix\n- Lauftext mit eigener Pixelschrift (Umlaute, Regenbogen/Farbton/Weiß)\n- 10 Bilder und 10 Animationen in „☺ Bilder & Text“\n- Form → Matrix: Größe, Serpentine, Richtung, Startecke, Test-Lauflicht"
+  "notes": "Effekte laufen wieder nach Scan/Matrix\n- Kamera wird beim Verlassen von „Scannen“, beim Effektwechsel und bei „Live senden“ automatisch beendet\n- Matrix über die ganze Kette ersetzt die alte Form vollständig"
 }
