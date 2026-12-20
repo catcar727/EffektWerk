@@ -1,11 +1,11 @@
 {
   "app": "EffektWerk",
   "package": "de.hitzler.effektwerk",
-  "version": "7.9",
-  "versionCode": 70,
-  "url": "https://raw.githubusercontent.com/catcar727/EffektWerk/main/apk/effektwerk-7.9-release.apk",
+  "version": "8.0",
+  "versionCode": 71,
+  "url": "https://raw.githubusercontent.com/catcar727/EffektWerk/main/apk/effektwerk-8.0-release.apk",
   "size": 1037085,
-  "sha256": "667308672b3f1ca169fe3562630c39765a3d0d3fc66881fa844f1d2db5e1f232",
+  "sha256": "03743b11fb74465d682565190952d496367806072421d3e2e77be53e4af1c0c1",
   "date": "2026-12-20",
-  "notes": "EffektWerk 7.9 – Eigene Bilder, GIFs & Videos\n- Neuer Effekt „Eigenes Bild/Video“: Foto, GIF oder Video auf die LEDs\n- Füllen oder ganz zeigen, Tempo ½×/1×/2×\n- Matrix: Breite/Höhe 8–64 per Antippen, neue Vorlagen bis 48×48"
+  "notes": "EffektWerk 8.0 – Effekte nach Themen\n- Effekte in aufklappbaren Kategorien, dazu eine Suche\n- Gewählten Effekt nochmal antippen: Einstellungs-Fenster\n- Favoriten & Auto-Wechsel in der Kategorie ★ Favoriten"
 }
