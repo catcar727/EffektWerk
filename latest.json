@@ -1,11 +1,11 @@
 {
   "app": "EffektWerk",
   "package": "de.hitzler.effektwerk",
-  "version": "7.0",
-  "versionCode": 61,
-  "url": "https://raw.githubusercontent.com/catcar727/EffektWerk/main/apk/effektwerk-7.0-release.apk",
-  "size": 1016605,
-  "sha256": "59b43309470ed251b2861382653ef9681fcfff574045f86892e4750957011852",
+  "version": "7.1",
+  "versionCode": 62,
+  "url": "https://raw.githubusercontent.com/catcar727/EffektWerk/main/apk/effektwerk-7.1-release.apk",
+  "size": 1020701,
+  "sha256": "0f19ac2d4868dc8772fa1d2fd395da339ebcbee166ae9e8647b41f470178ab98",
   "date": "2026-12-20",
-  "notes": "Effekte laufen wieder nach Scan/Matrix\n- Kamera wird beim Verlassen von „Scannen“, beim Effektwechsel und bei „Live senden“ automatisch beendet\n- Matrix über die ganze Kette ersetzt die alte Form vollständig"
+  "notes": "Lauftext mit Emojis, Wetter und Home Assistant\n- Emojis als farbige Pixelbilder\n- Endlosschleife ohne Lücke\n- Platzhalter für Uhrzeit, Datum, Wetter, Temperatur und Home-Assistant-Werte\n- Neuer Effekt „Wetter“"
 }
