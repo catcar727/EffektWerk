@@ -1,11 +1,11 @@
 {
   "app": "EffektWerk",
   "package": "de.hitzler.effektwerk",
-  "version": "7.6",
-  "versionCode": 67,
-  "url": "https://raw.githubusercontent.com/catcar727/EffektWerk/main/apk/effektwerk-7.6-release.apk",
-  "size": 1028893,
-  "sha256": "7ec01ebf63f4feee38c2df12a107447392685f28241d4dad1a93e4ececd0896b",
+  "version": "7.7",
+  "versionCode": 68,
+  "url": "https://raw.githubusercontent.com/catcar727/EffektWerk/main/apk/effektwerk-7.7-release.apk",
+  "size": 1032989,
+  "sha256": "66147c82487092ed1ef8b8a4216b530adfdfe1499878509b51cd4be73d6cbfb3",
   "date": "2026-12-20",
-  "notes": "Wetter-Ort per Postleitzahl\n- PLZ für Deutschland, Österreich und Schweiz\n- Auch „89564 Nattheim“ oder „D-89564“\n- Bei mehreren Treffern Auswahl per Tippen"
+  "notes": "Wetter per Standort\n- 📍-Knopf: aktueller Standort als Wetter-Ort\n- Ortsname wird automatisch ermittelt"
 }
