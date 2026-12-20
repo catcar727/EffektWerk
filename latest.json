@@ -1,11 +1,11 @@
 {
   "app": "EffektWerk",
   "package": "de.hitzler.effektwerk",
-  "version": "7.7",
-  "versionCode": 68,
-  "url": "https://raw.githubusercontent.com/catcar727/EffektWerk/main/apk/effektwerk-7.7-release.apk",
+  "version": "7.8",
+  "versionCode": 69,
+  "url": "https://raw.githubusercontent.com/catcar727/EffektWerk/main/apk/effektwerk-7.8-release.apk",
   "size": 1032989,
-  "sha256": "66147c82487092ed1ef8b8a4216b530adfdfe1499878509b51cd4be73d6cbfb3",
+  "sha256": "a4e48600e0218eccd6ada6527f2501365c5f830f8797bbd2628979347db8cc43",
   "date": "2026-12-20",
-  "notes": "Wetter per Standort\n- 📍-Knopf: aktueller Standort als Wetter-Ort\n- Ortsname wird automatisch ermittelt"
+  "notes": "EffektWerk 7.8 – Matrix-Vorlagen & Panels\n- 12 Matrix-Vorlagen, hochkant und quer (16×32, 32×16, 8×32 …)\n- Mehrere Panels kombinieren: nebeneinander, untereinander, 2×2\n- „⇄ drehen“ tauscht Breite und Höhe"
 }
