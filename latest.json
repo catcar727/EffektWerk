@@ -1,11 +1,11 @@
 {
   "app": "EffektWerk",
   "package": "de.hitzler.effektwerk",
-  "version": "7.3",
-  "versionCode": 64,
-  "url": "https://raw.githubusercontent.com/catcar727/EffektWerk/main/apk/effektwerk-7.3-release.apk",
+  "version": "7.4",
+  "versionCode": 65,
+  "url": "https://raw.githubusercontent.com/catcar727/EffektWerk/main/apk/effektwerk-7.4-release.apk",
   "size": 1024797,
-  "sha256": "9424db4e1f5f15a518b6375b1228aa7525ecd9749642bc72de606dc25d291e62",
+  "sha256": "a8021100d89df9b9c7086b314b6865a82c4be592ae1b8fc0934ac68257a78473",
   "date": "2026-12-20",
-  "notes": "Nachrichten von Home Assistant\n- Text-Helfer wird sofort per WebSocket empfangen\n- Nachricht läuft als Lauftext über den Effekt, danach geht es weiter\n- Farbe, Wiederholungen, optional auch bei ausgeschaltetem Live"
+  "notes": "Animiertes Wetter\n- Sonne strahlt, Wolken ziehen, Regen fällt, Schnee rieselt, Blitze zucken, Nebel wabert\n- Nachts Mond mit funkelnden Sternen\n- Ab 16 Zeilen: Symbol oben, Temperatur unten"
 }
