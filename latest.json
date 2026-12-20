@@ -1,11 +1,11 @@
 {
   "app": "EffektWerk",
   "package": "de.hitzler.effektwerk",
-  "version": "8.4",
-  "versionCode": 75,
-  "url": "https://raw.githubusercontent.com/catcar727/EffektWerk/main/apk/effektwerk-8.4-release.apk",
+  "version": "8.5",
+  "versionCode": 76,
+  "url": "https://raw.githubusercontent.com/catcar727/EffektWerk/main/apk/effektwerk-8.5-release.apk",
   "size": 1045277,
-  "sha256": "560a5e46e408b3bb70f54358d97c0912ddfe694ef0a9555d46eecc53d5118ea8",
+  "sha256": "f803b2b4710ad376764ada079334f8edb56ef2fb1441fd358d1a65a136485665",
   "date": "2026-12-20",
-  "notes": "EffektWerk 8.4 – WLED-2D automatisch\n- Ist in WLED eine 2D-Matrix eingerichtet, nutzt die App deren Raster automatisch\n- Alte eigene LED-Karten werden erkannt und ignoriert"
+  "notes": "EffektWerk 8.5 – Bilder ganz sichtbar\n- Smileys und Bilder werden auf breiten/hohen Matrizen nicht mehr abgeschnitten"
 }
