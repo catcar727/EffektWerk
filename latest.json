@@ -1,11 +1,11 @@
 {
   "app": "EffektWerk",
   "package": "de.hitzler.effektwerk",
-  "version": "8.5",
-  "versionCode": 76,
-  "url": "https://raw.githubusercontent.com/catcar727/EffektWerk/main/apk/effektwerk-8.5-release.apk",
-  "size": 1045277,
-  "sha256": "f803b2b4710ad376764ada079334f8edb56ef2fb1441fd358d1a65a136485665",
+  "version": "8.6",
+  "versionCode": 77,
+  "url": "https://raw.githubusercontent.com/catcar727/EffektWerk/main/apk/effektwerk-8.6-release.apk",
+  "size": 1049373,
+  "sha256": "acc52002358dd3c357dda00c59aeec7b023855e7aa47e2252fd1906ab767b617",
   "date": "2026-12-20",
-  "notes": "EffektWerk 8.5 – Bilder ganz sichtbar\n- Smileys und Bilder werden auf breiten/hohen Matrizen nicht mehr abgeschnitten"
+  "notes": "EffektWerk 8.6 – Kategorie ▦ Matrix\n- 12 Matrix-Effekte: Spiel des Lebens, Feuerwerk, Klötzchenregen, Schlange, Aquarium, Sternenflug, Pixelfeuer, Pong, Herzen, Nachtlandschaft, Tunnel, Pixel-Männchen\n- 4 Pixelbilder: Rakete, Katze, Blume, Geschenk"
 }
