@@ -1,11 +1,11 @@
 {
   "app": "EffektWerk",
   "package": "de.hitzler.effektwerk",
-  "version": "7.1",
-  "versionCode": 62,
-  "url": "https://raw.githubusercontent.com/catcar727/EffektWerk/main/apk/effektwerk-7.1-release.apk",
+  "version": "7.2",
+  "versionCode": 63,
+  "url": "https://raw.githubusercontent.com/catcar727/EffektWerk/main/apk/effektwerk-7.2-release.apk",
   "size": 1020701,
-  "sha256": "0f19ac2d4868dc8772fa1d2fd395da339ebcbee166ae9e8647b41f470178ab98",
+  "sha256": "99fe7d80db8dc0873622e1b948ea9cacbcbb80e2f67a0c346e587b6825a6d8b7",
   "date": "2026-12-20",
-  "notes": "Lauftext mit Emojis, Wetter und Home Assistant\n- Emojis als farbige Pixelbilder\n- Endlosschleife ohne Lücke\n- Platzhalter für Uhrzeit, Datum, Wetter, Temperatur und Home-Assistant-Werte\n- Neuer Effekt „Wetter“"
+  "notes": "Uhrzeit überarbeitet\n- „Uhrzeit“ als Endlos-Lauftext mit Wochentag und Datum\n- Neu: „Uhr kompakt“ – Stunden oben, Minuten unten (ab 16×16)\n- Lauftext auf kleinen Matrizen in passender Größe"
 }
