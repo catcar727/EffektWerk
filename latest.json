@@ -1,11 +1,11 @@
 {
   "app": "EffektWerk",
   "package": "de.hitzler.effektwerk",
-  "version": "7.5",
-  "versionCode": 66,
-  "url": "https://raw.githubusercontent.com/catcar727/EffektWerk/main/apk/effektwerk-7.5-release.apk",
+  "version": "7.6",
+  "versionCode": 67,
+  "url": "https://raw.githubusercontent.com/catcar727/EffektWerk/main/apk/effektwerk-7.6-release.apk",
   "size": 1028893,
-  "sha256": "36bfd8bc5187859596dc7c88d5d6598857188120fb289af01ac2f56ea77f6209",
+  "sha256": "7ec01ebf63f4feee38c2df12a107447392685f28241d4dad1a93e4ececd0896b",
   "date": "2026-12-20",
-  "notes": "Demomodus\n- EffektWerk ohne Gerät testen (Geräte-Reiter)\n- Hexgrid, Matrix 16×16 / 32×8 / 32×16, Ring oder Streifen als virtuelles Gerät\n- Große Vorschau, es wird nichts gesendet"
+  "notes": "Wetter-Ort per Postleitzahl\n- PLZ für Deutschland, Österreich und Schweiz\n- Auch „89564 Nattheim“ oder „D-89564“\n- Bei mehreren Treffern Auswahl per Tippen"
 }
