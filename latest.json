@@ -1,11 +1,11 @@
 {
   "app": "EffektWerk",
   "package": "de.hitzler.effektwerk",
-  "version": "8.6",
-  "versionCode": 77,
-  "url": "https://raw.githubusercontent.com/catcar727/EffektWerk/main/apk/effektwerk-8.6-release.apk",
-  "size": 1049373,
-  "sha256": "acc52002358dd3c357dda00c59aeec7b023855e7aa47e2252fd1906ab767b617",
+  "version": "8.7",
+  "versionCode": 78,
+  "url": "https://raw.githubusercontent.com/catcar727/EffektWerk/main/apk/effektwerk-8.7-release.apk",
+  "size": 1205021,
+  "sha256": "113f82b7ca86ae9e37e966f256ea4f8eede7ec93de7ab7cdf47eaa80d5d1686f",
   "date": "2026-12-20",
-  "notes": "EffektWerk 8.6 – Kategorie ▦ Matrix\n- 12 Matrix-Effekte: Spiel des Lebens, Feuerwerk, Klötzchenregen, Schlange, Aquarium, Sternenflug, Pixelfeuer, Pong, Herzen, Nachtlandschaft, Tunnel, Pixel-Männchen\n- 4 Pixelbilder: Rakete, Katze, Blume, Geschenk"
+  "notes": "EffektWerk 8.7 – Weihnachten, Bilder & WLED-Mikro\n- Kategorie 🎄 Weihnachten mit 9 Effekten\n- Kategorie 🖼 Bilder: 6 Pixelbilder, Alpensee animiert, Diashow\n- ♪-Effekte über das Mikrofon des WLED-Controllers (Knopf „WLED-Mikro“)"
 }
