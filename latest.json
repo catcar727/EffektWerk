@@ -1,11 +1,11 @@
 {
   "app": "EffektWerk",
   "package": "de.hitzler.effektwerk",
-  "version": "7.2",
-  "versionCode": 63,
-  "url": "https://raw.githubusercontent.com/catcar727/EffektWerk/main/apk/effektwerk-7.2-release.apk",
-  "size": 1020701,
-  "sha256": "99fe7d80db8dc0873622e1b948ea9cacbcbb80e2f67a0c346e587b6825a6d8b7",
+  "version": "7.3",
+  "versionCode": 64,
+  "url": "https://raw.githubusercontent.com/catcar727/EffektWerk/main/apk/effektwerk-7.3-release.apk",
+  "size": 1024797,
+  "sha256": "9424db4e1f5f15a518b6375b1228aa7525ecd9749642bc72de606dc25d291e62",
   "date": "2026-12-20",
-  "notes": "Uhrzeit überarbeitet\n- „Uhrzeit“ als Endlos-Lauftext mit Wochentag und Datum\n- Neu: „Uhr kompakt“ – Stunden oben, Minuten unten (ab 16×16)\n- Lauftext auf kleinen Matrizen in passender Größe"
+  "notes": "Nachrichten von Home Assistant\n- Text-Helfer wird sofort per WebSocket empfangen\n- Nachricht läuft als Lauftext über den Effekt, danach geht es weiter\n- Farbe, Wiederholungen, optional auch bei ausgeschaltetem Live"
 }
