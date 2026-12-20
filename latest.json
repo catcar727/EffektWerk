@@ -1,11 +1,11 @@
 {
   "app": "EffektWerk",
   "package": "de.hitzler.effektwerk",
-  "version": "8.0",
-  "versionCode": 71,
-  "url": "https://raw.githubusercontent.com/catcar727/EffektWerk/main/apk/effektwerk-8.0-release.apk",
-  "size": 1037085,
-  "sha256": "03743b11fb74465d682565190952d496367806072421d3e2e77be53e4af1c0c1",
+  "version": "8.1",
+  "versionCode": 72,
+  "url": "https://raw.githubusercontent.com/catcar727/EffektWerk/main/apk/effektwerk-8.1-release.apk",
+  "size": 1041181,
+  "sha256": "7a2bdc1d684d6046a27df3b753575eadf388bdd6f4f0587b52bac564ada60b20",
   "date": "2026-12-20",
-  "notes": "EffektWerk 8.0 – Effekte nach Themen\n- Effekte in aufklappbaren Kategorien, dazu eine Suche\n- Gewählten Effekt nochmal antippen: Einstellungs-Fenster\n- Favoriten & Auto-Wechsel in der Kategorie ★ Favoriten"
+  "notes": "EffektWerk 8.1 – WLED-2D-Matrizen\n- Erkennt Matrizen, die in WLED schon als 2D eingerichtet sind (auch über mehrere GPIOs)\n- Knopf „WLED-Raster übernehmen“ unter Form → Matrix\n- Keine doppelte Umsortierung mehr"
 }
