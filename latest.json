@@ -1,11 +1,11 @@
 {
   "app": "EffektWerk",
   "package": "de.hitzler.effektwerk",
-  "version": "7.4",
-  "versionCode": 65,
-  "url": "https://raw.githubusercontent.com/catcar727/EffektWerk/main/apk/effektwerk-7.4-release.apk",
-  "size": 1024797,
-  "sha256": "a8021100d89df9b9c7086b314b6865a82c4be592ae1b8fc0934ac68257a78473",
+  "version": "7.5",
+  "versionCode": 66,
+  "url": "https://raw.githubusercontent.com/catcar727/EffektWerk/main/apk/effektwerk-7.5-release.apk",
+  "size": 1028893,
+  "sha256": "36bfd8bc5187859596dc7c88d5d6598857188120fb289af01ac2f56ea77f6209",
   "date": "2026-12-20",
-  "notes": "Animiertes Wetter\n- Sonne strahlt, Wolken ziehen, Regen fällt, Schnee rieselt, Blitze zucken, Nebel wabert\n- Nachts Mond mit funkelnden Sternen\n- Ab 16 Zeilen: Symbol oben, Temperatur unten"
+  "notes": "Demomodus\n- EffektWerk ohne Gerät testen (Geräte-Reiter)\n- Hexgrid, Matrix 16×16 / 32×8 / 32×16, Ring oder Streifen als virtuelles Gerät\n- Große Vorschau, es wird nichts gesendet"
 }
